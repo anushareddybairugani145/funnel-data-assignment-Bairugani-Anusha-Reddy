@@ -1,5 +1,3 @@
-# funnel-data-assignment-Bairugani-Anusha-Reddy
-
 README
 Funnel Data Analysis - Data Analytics Internship
 Project Description
